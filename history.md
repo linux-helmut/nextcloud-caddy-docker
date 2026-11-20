@@ -4,9 +4,9 @@
 - Talk optional erweitert
   - Talk High Performance Backend (AIO-Talk)
   - `config.env` um Talk-Domain erweitert
-  - Caddy um Port 3478 (TCP/UDP) erweitert
+  - Caddy um $TALK_DOMAIN erweitert
   - Nextcloud Talk App optional installierbar
-  - Automatische Konfiguration über OCC
+  - optionale automatische Konfiguration über OCC
 
 ## v1.2.1
 - PHP-8.5-Konfiguration bereinigt und überarbeitet
